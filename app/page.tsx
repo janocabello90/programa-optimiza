@@ -30,14 +30,20 @@ export default function Home() {
               </svg>
             </div>
             <span className="block mt-2" style={{ color: '#D4AF37' }}>
-              a negocio rentable con equipo y control
+              a negocio rentable con equipo y procesos eficientes
             </span>
-            <br />
-            <div className="flex items-center justify-center gap-3 mt-2">
-              <svg className="w-6 h-6 md:w-8 md:h-8 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" style={{ color: '#10b981' }}>
-                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M5 13l4 4L19 7" />
+            <div className="flex justify-center items-center my-4">
+              <svg className="w-8 h-8 md:w-10 md:h-10" fill="none" stroke="currentColor" viewBox="0 0 24 24" style={{ color: '#D4AF37' }}>
+                <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M19 14l-7 7m0 0l-7-7m7 7V3" />
               </svg>
-              <span className="text-4xl md:text-6xl">en 90 días.</span>
+            </div>
+            <div className="flex items-center justify-center mt-4">
+              <div className="inline-flex items-center gap-3 px-6 py-4 rounded-lg border-2" style={{ backgroundColor: 'rgba(212, 175, 55, 0.1)', borderColor: '#D4AF37' }}>
+                <svg className="w-6 h-6 md:w-8 md:h-8 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" style={{ color: '#D4AF37' }}>
+                  <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
+                </svg>
+                <span className="text-3xl md:text-5xl font-bold text-white">en 90 días.</span>
+              </div>
             </div>
           </h1>
           
@@ -151,19 +157,21 @@ export default function Home() {
           </div>
 
           {/* Frase final destacada */}
-          <div className="pt-8 relative">
-            <div className="absolute -top-2 -right-2 z-10">
-              <img 
-                src="/fr-tip.svg" 
-                alt="Verificación" 
-                className="w-36 h-36 md:w-48 md:h-48"
-              />
+          <div className="pt-8">
+            <div className="flex flex-col md:flex-row items-center gap-4 md:gap-6 py-6 px-6 md:py-8 md:px-8 rounded-lg" style={{ backgroundColor: 'rgba(212, 175, 55, 0.08)' }}>
+              <div className="flex-shrink-0">
+                <img 
+                  src="/fr-tip.svg" 
+                  alt="Verificación" 
+                  className="w-24 h-24 md:w-32 md:h-32"
+                />
+              </div>
+              <p className="text-xl md:text-2xl lg:text-3xl font-bold text-center md:text-left flex-1" style={{ color: '#001f3f' }}>
+                El problema no es tu clínica, ni tu equipo.
+                <br />
+                El problema es que funciona sin <span style={{ color: '#D4AF37' }}>sistemas</span>.
+              </p>
             </div>
-            <p className="text-2xl md:text-3xl font-bold text-center py-8 px-8 rounded-lg" style={{ color: '#001f3f', backgroundColor: 'rgba(212, 175, 55, 0.08)' }}>
-              El problema no es tu clínica.
-              <br />
-              Es que funciona sin <span style={{ color: '#D4AF37' }}>sistema</span>.
-            </p>
           </div>
         </div>
       </section>
@@ -249,15 +257,15 @@ export default function Home() {
               <p className="text-white/80 text-sm leading-relaxed">Definimos tu metodología clínica única, no una copia de otros modelos.</p>
             </div>
 
-            {/* Programas de alto valor */}
+            {/* Fisioterapia de Alto Valor */}
             <div className="bg-white/5 backdrop-blur-sm p-6 rounded-lg border" style={{ borderColor: 'rgba(212, 175, 55, 0.2)' }}>
               <div className="flex items-center gap-3 mb-4">
                 <svg className="w-6 h-6 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24" style={{ color: '#D4AF37' }}>
                   <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
                 </svg>
-                <h3 className="text-xl font-bold text-white">Programas de alto valor</h3>
+                <h3 className="text-xl font-bold text-white">Fisioterapia de Alto Valor</h3>
               </div>
-              <p className="text-white/80 text-sm leading-relaxed">Diseñamos programas que sustituyen sesiones sueltas y aumentan el margen.</p>
+              <p className="text-white/80 text-sm leading-relaxed">Te ayudamos a diseñar programas que sustituyen el sistema "sesión por sesión" para aumentar tu rentabilidad y tu margen.</p>
             </div>
 
             {/* Procesos y roles claros */}
@@ -291,7 +299,7 @@ export default function Home() {
                 </svg>
                 <h3 className="text-xl font-bold text-white">Control y rentabilidad</h3>
               </div>
-              <p className="text-white/80 text-sm leading-relaxed">Recuperas el control de tu clínica y mejoras la rentabilidad de forma sostenible.</p>
+              <p className="text-white/80 text-sm leading-relaxed">Recuperas el control económico de tu clínica y una dirección clara para alinear tu negocio con tu vida.</p>
             </div>
 
             {/* Modelo de negocio y monetización */}
@@ -365,27 +373,27 @@ export default function Home() {
           <div className="grid md:grid-cols-2 gap-6">
             <div className="bg-white p-6 rounded-lg border-l-4 shadow-sm" style={{ borderColor: '#D4AF37' }}>
               <p className="text-lg font-semibold text-gray-900 mb-2">Metodología clara que tu equipo puede ejecutar</p>
-              <p className="text-gray-600">→ No depende de ti para funcionar.</p>
+              <p className="text-gray-600">→ El equipo la ejecuta sin depender de ti.</p>
             </div>
             <div className="bg-white p-6 rounded-lg border-l-4 shadow-sm" style={{ borderColor: '#D4AF37' }}>
-              <p className="text-lg font-semibold text-gray-900 mb-2">Programas de salud que sustituyen sesiones sueltas</p>
-              <p className="text-gray-600">→ Aumentan valor y margen.</p>
+              <p className="text-lg font-semibold text-gray-900 mb-2">Programas de salud claros y fáciles de vender</p>
+              <p className="text-gray-600">→ El paciente entiende el valor desde la primera conversación.</p>
             </div>
             <div className="bg-white p-6 rounded-lg border-l-4 shadow-sm" style={{ borderColor: '#D4AF37' }}>
               <p className="text-lg font-semibold text-gray-900 mb-2">Equipo con roles, procesos y criterio</p>
-              <p className="text-gray-600">→ Menos fricción, más responsabilidad.</p>
+              <p className="text-gray-600">→ Cada persona sabe qué hacer y cómo hacerlo.</p>
             </div>
             <div className="bg-white p-6 rounded-lg border-l-4 shadow-sm" style={{ borderColor: '#D4AF37' }}>
               <p className="text-lg font-semibold text-gray-900 mb-2">Menos dependencia del dueño</p>
-              <p className="text-gray-600">→ Puedes salir de la ecuación sin que todo se pare.</p>
+              <p className="text-gray-600">→ Puedes salir de la ecuación sin que la clínica se resienta.</p>
             </div>
             <div className="bg-white p-6 rounded-lg border-l-4 shadow-sm" style={{ borderColor: '#D4AF37' }}>
               <p className="text-lg font-semibold text-gray-900 mb-2">Negocio más rentable y predecible</p>
-              <p className="text-gray-600">→ Decisiones con datos, no intuición.</p>
+              <p className="text-gray-600">→ Tomas decisiones con números claros, no sensaciones.</p>
             </div>
             <div className="bg-white p-6 rounded-lg border-l-4 shadow-sm" style={{ borderColor: '#D4AF37' }}>
               <p className="text-lg font-semibold text-gray-900 mb-2">Base sólida para crecer sin romperte</p>
-              <p className="text-gray-600">→ Escalar sin caos.</p>
+              <p className="text-gray-600">→ Crecer sin improvisar ni romper lo que funciona.</p>
             </div>
           </div>
         </div>
@@ -510,36 +518,85 @@ export default function Home() {
               Nuestro compromiso contigo
             </h2>
             <h3 className="text-xl md:text-2xl font-semibold" style={{ color: '#D4AF37' }}>
-              Garantía de compromiso total
+              Compromiso OPTIMIZA
             </h3>
           </div>
           
-          <div className="grid md:grid-cols-2 gap-8 md:gap-12 items-stretch">
-            {/* Columna izquierda - Texto */}
-            <div className="space-y-6 text-lg text-white/90 leading-relaxed flex flex-col justify-center">
-            <p>
-              OPTIMIZA no es una formación. Es un proceso de reestructuración real.
-            </p>
-            <p>
-              Si sigues el sistema, tomas las decisiones necesarias y aplicas lo trabajado durante los 90 días, tu clínica tiene que funcionar mejor.
-            </p>
-            <p>
-                <strong style={{ color: '#D4AF37' }}>Y si al finalizar el proceso no lo ha hecho, no nos vamos.</strong>
+          <div className="space-y-12">
+            {/* Texto */}
+            <div className="space-y-6 text-lg text-white/90 leading-relaxed max-w-4xl mx-auto">
+              <p>
+                OPTIMIZA no es una formación.
+                <br />
+                Es un proceso de reestructuración real de tu clínica.
               </p>
               <p>
-                Analizamos contigo qué ha ocurrido, ajustamos lo necesario y seguimos acompañándote hasta que el sistema funcione en tu clínica.
+                Durante 90 días trabajamos contigo para diseñar e implementar un sistema que permita que tu clínica funcione mejor, con más control, claridad y rentabilidad.
               </p>
               <p>
-                Porque el objetivo no es terminar OPTIMIZA. Es que salgas de ella con una clínica que funciona.
+                Nuestro compromiso es acompañarte en ese proceso con criterio, estructura y seguimiento real.
+              </p>
+              <p>
+                Si al finalizar los 90 días has:
+              </p>
+              <ul className="space-y-2 ml-4">
+                <li className="flex items-start">
+                  <span className="mr-3 flex-shrink-0" style={{ color: '#D4AF37' }}>•</span>
+                  <span>participado en las sesiones,</span>
+                </li>
+                <li className="flex items-start">
+                  <span className="mr-3 flex-shrink-0" style={{ color: '#D4AF37' }}>•</span>
+                  <span>tomado las decisiones necesarias,</span>
+                </li>
+                <li className="flex items-start">
+                  <span className="mr-3 flex-shrink-0" style={{ color: '#D4AF37' }}>•</span>
+                  <span>ejecutado las acciones acordadas,</span>
+                </li>
+              </ul>
+              <p>
+                y aun así el sistema no está funcionando como debería en tu clínica,
+              </p>
+              <p>
+                <strong style={{ color: '#D4AF37' }}>no te dejamos solo.</strong>
+              </p>
+              <p>
+                Revisamos contigo qué ha ocurrido, ajustamos lo necesario y te acompañamos en una fase de ajuste para asegurar que el sistema queda correctamente implementado.
+              </p>
+              <p>
+                Además, al finalizar OPTIMIZA, pasas a formar parte de nuestra comunidad privada FR PRO, donde tendrás:
+              </p>
+              <ul className="space-y-2 ml-4">
+                <li className="flex items-start">
+                  <span className="mr-3 flex-shrink-0" style={{ color: '#D4AF37' }}>•</span>
+                  <span>sesiones periódicas de check y control,</span>
+                </li>
+                <li className="flex items-start">
+                  <span className="mr-3 flex-shrink-0" style={{ color: '#D4AF37' }}>•</span>
+                  <span>revisión estratégica del negocio,</span>
+                </li>
+                <li className="flex items-start">
+                  <span className="mr-3 flex-shrink-0" style={{ color: '#D4AF37' }}>•</span>
+                  <span>acompañamiento para consolidar y evolucionar el sistema,</span>
+                </li>
+                <li className="flex items-start">
+                  <span className="mr-3 flex-shrink-0" style={{ color: '#D4AF37' }}>•</span>
+                  <span>acceso a criterio y experiencia para tomar mejores decisiones durante el año.</span>
+                </li>
+              </ul>
+              <p>
+                Porque el objetivo no es terminar OPTIMIZA.
+              </p>
+              <p>
+                Es que el sistema que construimos contigo se mantenga, funcione y crezca con cabeza.
               </p>
             </div>
             
-            {/* Columna derecha - Imagen */}
-            <div className="flex justify-center md:justify-end h-full">
+            {/* Imagen */}
+            <div className="-mx-4 w-[calc(100%+2rem)] max-w-[calc(100%+2rem)]">
               <img 
                 src="/alexyjano - Editada.png" 
                 alt="Alex y Jano" 
-                className="w-full h-full max-w-md rounded-lg shadow-lg object-cover"
+                className="w-full rounded-lg shadow-lg"
               />
             </div>
           </div>
