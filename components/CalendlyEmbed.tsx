@@ -23,7 +23,7 @@ export default function CalendlyEmbed() {
   return (
     <div 
       className="calendly-inline-widget" 
-      data-url="https://calendly.com/janocabello/admision-en-optimiza?hide_event_type_details=1"
+      data-url="https://calendly.com/soporte-gj0z/admision-programa-optimiza"
       style={{ minWidth: '320px', height: '700px' }}
     />
   )

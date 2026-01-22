@@ -477,9 +477,15 @@ export default function Home() {
                 </div>
                 <div className="p-4 rounded-lg bg-gray-50">
                   <h4 className="text-lg font-semibold mb-2" style={{ color: '#001f3f' }}>Mastermind presencial final (Madrid)</h4>
-                  <p className="text-gray-700 text-sm">
+                  <p className="text-gray-700 text-sm mb-2">
                     Una jornada completa con tu grupo para cerrar el sistema y definir el rumbo del negocio.
                   </p>
+                  <div className="mt-3 p-3 rounded" style={{ backgroundColor: 'rgba(212, 175, 55, 0.1)', borderLeft: '3px solid #D4AF37' }}>
+                    <p className="text-sm font-bold mb-1" style={{ color: '#001f3f' }}>BONUS EXTRA ESPECIAL</p>
+                    <p className="text-sm text-gray-700">
+                      Mastermind de cierre de programa con todo tu equipo un día entero en formación de ventas. "Enseñamos a vender a tu equipo"
+                    </p>
+                  </div>
                 </div>
               </div>
             </div>
@@ -753,7 +759,33 @@ export default function Home() {
               <div className="text-center">
                 <p className="text-base text-gray-600 mb-3">Primera edición · Programa cerrado</p>
                 <p className="text-4xl md:text-5xl font-bold mb-2" style={{ color: '#D4AF37' }}>7.500 € + IVA</p>
-                <p className="text-sm text-gray-500">El grupo empieza en febrero · las condiciones de precio no se repetirán</p>
+                <p className="text-sm text-gray-500 mb-6">El grupo empieza en febrero · las condiciones de precio no se repetirán</p>
+                
+                {/* Tabla de financiación */}
+                <div className="max-w-md mx-auto mt-6">
+                  <p className="text-sm font-semibold mb-3 text-center" style={{ color: '#001f3f' }}>OPCIONES DE PAGO:</p>
+                  <table className="w-full border-collapse border" style={{ borderColor: 'rgba(0, 31, 63, 0.2)' }}>
+                    <tbody>
+                      <tr className="border-b" style={{ borderColor: 'rgba(0, 31, 63, 0.2)' }}>
+                        <td className="py-3 px-4 text-left text-sm text-gray-700">
+                          <span className="font-semibold">A)</span> 3 cuotas de 2.500 € + IVA
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="py-3 px-4 text-left text-sm" style={{ backgroundColor: 'rgba(212, 175, 55, 0.1)' }}>
+                          <div className="flex items-center justify-between">
+                            <span>
+                              <span className="font-semibold">B)</span> 1 pago único de 6.900 € + IVA
+                            </span>
+                            <span className="ml-3 px-2 py-1 rounded text-xs font-bold text-white" style={{ backgroundColor: '#D4AF37' }}>
+                              OPCIÓN MÁS ECONÓMICA
+                            </span>
+                          </div>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
               </div>
             </div>
             

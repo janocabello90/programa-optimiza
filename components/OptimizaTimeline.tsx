@@ -36,9 +36,9 @@ const timelineItems: TimelineItem[] = [
   },
   {
     period: 'MAYO — Cierre presencial (Mastermind)',
-    title: 'Cerramos el sistema y definimos el siguiente salto',
-    description: 'Jornada completa para consolidar y planificar crecimiento sin caos.',
-    deliverable: 'Plan 90 días siguiente.'
+    title: 'BONUS EXTRA ESPECIAL',
+    description: 'Mastermind de cierre de programa con todo tu equipo un día entero en formación de ventas. "Enseñamos a vender a tu equipo"',
+    deliverable: 'Equipo formado en ventas + Plan 90 días siguiente.'
   },
 ]
 
